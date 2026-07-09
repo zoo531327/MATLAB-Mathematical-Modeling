@@ -1,0 +1,13 @@
+# MATLAB 临时与备份文件（这些不需要上传）
+*.asv
+*.m~
+*.slxc
+
+# Simulink 编译/缓存文件夹（如果有）
+slprj/
+*.slx.r*
+
+# 操作系统/编辑器杂项
+.DS_Store
+Thumbs.db
+.vscode/
